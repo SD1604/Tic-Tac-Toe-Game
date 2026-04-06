@@ -4,7 +4,7 @@ A simple, responsive Tic-Tac-Toe game built with Vanilla JavaScript, HTML5, and 
 
 ## 🚀 Live Demo
 
-[View the Live Game Here](PASTE_YOUR_GITHUB_PAGES_URL_HERE)
+[View the Live Game Here](https://sd1604.github.io/Tic-Tac-Toe-Game/)
 
 ## ✨ Features
 
@@ -20,5 +20,5 @@ A simple, responsive Tic-Tac-Toe game built with Vanilla JavaScript, HTML5, and 
 
 ## 📖 How to Run Locally
 
-1. Clone the repo: `git clone https://github.com/YOUR_USERNAME/tic-tac-toe.git`
+1. Clone the repo: `git clone https://github.com/SD1604/Tic-Tac-Toe-Game`
 2. Open `index.html` in your browser (or use Live Server in VS Code).
